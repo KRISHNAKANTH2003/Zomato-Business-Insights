@@ -104,7 +104,7 @@ Open `Zomato_EDA.ipynb` to explore the analysis.
 
 ## 👨‍💻 Author
 
-**Krishnakanth Anbarasa**
+**Krishnakanth Anbarasan**
 
 GitHub: [KRISHNAKANTH2003](https://github.com/KRISHNAKANTH2003)
 
