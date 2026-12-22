@@ -70,7 +70,7 @@ Zomato-Restaurant-Data-Analysis/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/KRISHNAKANTH2003/Zomato-Business-Insights>
 ```
 
 Navigate to the project directory:
